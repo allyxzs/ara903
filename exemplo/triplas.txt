@@ -1,0 +1,45 @@
+# ARA 903 · Grafos de Conhecimento — triplas de exemplo
+# Formato: sujeito | relação | objeto   (uma tripla por linha)
+# Linhas começando com # são comentários. Grafo de astronomia montado à mão.
+
+# Planetas em órbita do Sol
+Mercurio | orbita | Sol
+Venus | orbita | Sol
+Terra | orbita | Sol
+Marte | orbita | Sol
+Jupiter | orbita | Sol
+Saturno | orbita | Sol
+
+# Luas
+Lua | satelite-de | Terra
+Io | satelite-de | Jupiter
+Europa | satelite-de | Jupiter
+Ganimedes | satelite-de | Jupiter
+Tita | satelite-de | Saturno
+
+# Pessoas e o que fizeram
+Galileu Galilei | observou | Jupiter
+Galileu Galilei | observou | Lua
+Galileu Galilei | descobriu | Io
+Galileu Galilei | descobriu | Europa
+Galileu Galilei | usou | Telescopio
+Galileu Galilei | defendeu | Heliocentrismo
+Christiaan Huygens | descobriu | Tita
+Christiaan Huygens | observou | Saturno
+Johannes Kepler | estudou | Marte
+Johannes Kepler | formulou | Leis de Kepler
+Isaac Newton | formulou | Gravitacao Universal
+Nicolau Copernico | propos | Heliocentrismo
+
+# Ideias
+Heliocentrismo | coloca-no-centro | Sol
+Leis de Kepler | descrevem-orbita-de | Marte
+Leis de Kepler | descrevem-orbita-de | Terra
+Gravitacao Universal | explica-orbita-de | Lua
+Gravitacao Universal | explica-orbita-de | Terra
+
+# Missões
+Apollo 11 | partiu-da | Terra
+Apollo 11 | pousou-em | Lua
+Sonda Cassini | visitou | Saturno
+Sonda Cassini | estudou | Tita
